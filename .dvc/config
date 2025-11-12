@@ -1,0 +1,4 @@
+[core]
+    remote = myremote1
+['remote "myremote1"']
+    url = C:\Users\madhu\AppData\Local\Temp/dvc2
